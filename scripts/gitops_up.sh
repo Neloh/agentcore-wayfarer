@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Create the local kind cluster, install ArgoCD and point it at the v2 branch.
+# Create the local kind cluster, install ArgoCD and point it at the main branch.
 # Nothing is published: the API server is on 127.0.0.1 and UIs are reached with kubectl port-forward.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -22,4 +22,4 @@ if ! kubectl -n wayfarer-observability get secret grafana-admin >/dev/null 2>&1;
 fi
 
 kubectl apply -f deploy/gitops/root-app.yaml
-echo "ArgoCD installed. Root app applied (tracks branch v2)."
+echo "ArgoCD installed. Root app applied (tracks branch main)."

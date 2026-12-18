@@ -6,7 +6,7 @@ Covers ADR 0005.
 sequenceDiagram
     autonumber
     participant Dev as Developer
-    participant GH as GitHub (v2 branch)
+    participant GH as GitHub (main)
     participant CB as CodeBuild (ARM64)
     participant ECR as ECR
     participant AC as ArgoCD (kind)

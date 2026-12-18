@@ -13,7 +13,7 @@ assumptions that must be confirmed in a lab account before they appear in any ar
 
 | Input | Value |
 |---|---|
-| Repo / branch | `Neloh/agentcore-enterprise-poc`, branch `v2` |
+| Repo / branch | `Neloh/agentcore-wayfarer`, branch `main` (started as branch `v2` of `Neloh/agentcore-enterprise-poc`) |
 | Region | us-east-1 |
 | Cluster for GitOps | local kind cluster running ArgoCD |
 | Knowledge graph | in-memory graph, no managed graph database |

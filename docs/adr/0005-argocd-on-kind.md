@@ -51,3 +51,6 @@ After the `staging` endpoint moved from version 2 to version 3, requests with an
 - The bake period must allow for old sessions draining.
 - An emergency rollback may also need to stop affected sessions (`StopRuntimeSession`). Not built yet.
 - v1's article said rollback is a pointer move with no redeploy. That is true, but it needs this qualification.
+
+## Repository move
+The project moved to `github.com/Neloh/agentcore-wayfarer` (branch `main`), with full history from branch `v2` of `Neloh/agentcore-enterprise-poc`. The ArgoCD manifests now track the new repository. The verification notes above were recorded against the old repository and branch.
