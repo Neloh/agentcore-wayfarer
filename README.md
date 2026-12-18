@@ -7,6 +7,8 @@ stays inside a written scope, never books without the user's explicit confirmati
 operated like a distributed system: idempotent API, bounded retries, versioned releases
 and rollback.
 
+Article: [Building a multi-agent travel concierge on Amazon Bedrock AgentCore](https://dev.to/neloh/building-a-multi-agent-travel-concierge-on-amazon-bedrock-agentcore-memory-guardrails-29d8) (source in `docs/article/`).
+
 This is sample code for learning, not an official AWS solution. Flights, resorts and
 payments are simulated. Nothing is booked or charged.
 
